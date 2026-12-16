@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T09:03:37.659Z",
+  "checkedAt": "2026-12-16T04:27:15.698Z",
   "total": 3,
   "up": 3,
   "down": 0,
@@ -9,7 +9,7 @@
       "url": "https://www.shopify.com",
       "up": true,
       "status": 200,
-      "latencyMs": 119,
+      "latencyMs": 143,
       "error": null
     },
     {
@@ -17,7 +17,7 @@
       "url": "https://www.github.com",
       "up": true,
       "status": 200,
-      "latencyMs": 100,
+      "latencyMs": 34,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "url": "https://example.com",
       "up": true,
       "status": 200,
-      "latencyMs": 32,
+      "latencyMs": 22,
       "error": null
     }
   ]
