@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T08:01:10.920Z",
+  "checkedAt": "2026-12-21T18:00:17.477Z",
   "total": 3,
   "up": 3,
   "down": 0,
@@ -17,7 +17,7 @@
       "url": "https://www.github.com",
       "up": true,
       "status": 200,
-      "latencyMs": 60,
+      "latencyMs": 39,
       "error": null
     },
     {
@@ -25,7 +25,7 @@
       "url": "https://example.com",
       "up": true,
       "status": 200,
-      "latencyMs": 33,
+      "latencyMs": 29,
       "error": null
     }
   ]
