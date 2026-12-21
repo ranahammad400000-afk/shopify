@@ -1,11 +1,11 @@
 # Service Status
 
-_Last checked: 2026-12-21T01:43:16.420Z_
+_Last checked: 2026-12-21T08:01:10.920Z_
 
 **3/3 up** · ✅ all systems operational
 
 | Service | Status | Code | Latency |
 | --- | --- | --- | --- |
-| [Shopify](https://www.shopify.com) | 🟢 up | 200 | 199 ms |
-| [GitHub](https://www.github.com) | 🟢 up | 200 | 289 ms |
-| [Example](https://example.com) | 🟢 up | 200 | 74 ms |
+| [Shopify](https://www.shopify.com) | 🟢 up | 200 | 177 ms |
+| [GitHub](https://www.github.com) | 🟢 up | 200 | 60 ms |
+| [Example](https://example.com) | 🟢 up | 200 | 33 ms |
